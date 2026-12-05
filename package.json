@@ -1,0 +1,14 @@
+{
+  "name": "pvf-placa-semicircular",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Explorador interactivo de la temperatura estacionaria en una placa semicircular (PVF en coordenadas polares).",
+  "scripts": {
+    "serve": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "verify": "node tests/verify.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
